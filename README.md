@@ -7,4 +7,4 @@ This REPO is to fully flesh out this foundational lab [Enterprise Endpoint Manag
 
 --- 
 ## Removing Pin from windows fresh boot and sign in page
-![Tenet Wide Wipe](Pin-Wipe-01.png)
+![Tenet Wide Wipe](Images/Pin-Wipe-01.png)
