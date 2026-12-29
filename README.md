@@ -3,4 +3,8 @@ An end-to-end cloud-native Windows 11 endpoint management, security hardening, a
 
 ---
 
-This Adds additional information on [Enterprise Endpoint Management & Zero-Touch Provisioning Lab (Intune & Entra ID)](https://github.com/Roatleroy/intune-autopilot-endpoint-lab)
+This REPO is to fully flesh out this foundational lab [Enterprise Endpoint Management & Zero-Touch Provisioning Lab (Intune & Entra ID)](https://github.com/Roatleroy/intune-autopilot-endpoint-lab)
+
+--- 
+## Removing Pin from windows fresh boot and sign in page
+[Tenet Wide Wipe](Pin-Wipe-01.png)
